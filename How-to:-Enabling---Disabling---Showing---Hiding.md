@@ -1,4 +1,4 @@
-The buttons in the Expanded frame behave the same way the button in the Edit Mode frame do: they hide the frame **during Edit Mode**!
+The buttons in the Expanded frame behave the same way the buttons in the Edit Mode frame do: they hide the frame **during Edit Mode**!
 
 ![image](https://user-images.githubusercontent.com/49792789/205512308-84d3a781-1a33-4ff4-b08a-cb5ae4ca0e77.png)
 
